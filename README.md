@@ -9,7 +9,8 @@
 ---
 
 ## 🌐 Socials
-[LinkedIn](www.linkedin.com/in/utku-sert-) • [GitHub](https://github.com/Utkusert98) )  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/utku-sert-)  
+[![GitHub](https://img.shields.io/badge/GitHub-181717.svg?logo=github&logoColor=white)](https://github.com/Utkusert98)  
 
 ---
 
@@ -26,12 +27,10 @@
 ---
 
 ## 📊 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=Utkusert98&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://github-readme-streak-stats.herokuapp.com/?user=Utkusert98&theme=github_dark&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Utkusert98&theme=github_dark&hide_border=false&layout=compact)  
+![](https://github-readme-stats.vercel.app/api?username=Utkusert98&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)  
+![](https://github-readme-streak-stats.herokuapp.com/?user=Utkusert98&theme=tokyonight&hide_border=false)  
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Utkusert98&theme=tokyonight&hide_border=false&layout=compact)  
 
 ---
 
 ![](https://visitcount.itsvg.in/api?id=Utkusert98&icon=0&color=0)
-
