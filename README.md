@@ -4,7 +4,7 @@
 - 🚀 On my journey to become a Full-Stack Developer  
 - 🌱 Currently learning JavaScript, Node.js, and React  
 - 💊 Pharmacist + Developer building a hybrid career  
-- 📫 Reach me at: **utku@example.com**  
+- 📫 Reach me at: **utkusert2@gmail.com**  
 
 ---
 
@@ -26,10 +26,12 @@
 ---
 
 ## 📊 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=UtkuSert&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)  
-![](https://nirzak-streak-stats.vercel.app/?user=UtkuSert&theme=github_dark&hide_border=false)  
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=UtkuSert&theme=github_dark&hide_border=false&layout=compact)  
+
+![](https://github-readme-stats.vercel.app/api?username=Utkusert98&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)  
+![](https://github-readme-streak-stats.herokuapp.com/?user=Utkusert98&theme=github_dark&hide_border=false)  
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Utkusert98&theme=github_dark&hide_border=false&layout=compact)  
 
 ---
 
-![](https://visitcount.itsvg.in/api?id=UtkuSert&icon=0&color=0)
+![](https://visitcount.itsvg.in/api?id=Utkusert98&icon=0&color=0)
+
